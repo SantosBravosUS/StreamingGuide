@@ -17,7 +17,7 @@
             max-width: 780px;
             font-size: 1.08rem;
             line-height: 1.9;
-            color: #5d6d7c;
+            color: #c3cbd0;
         }
 
         .article-body {
@@ -27,7 +27,7 @@
 
         .article-body p,
         .article-body li {
-            color: #5d6d7c;
+            color: #c3cbd0;
             line-height: 1.9;
         }
 
@@ -36,12 +36,12 @@
         }
 
         .article-body h3 {
-            color: var(--blue);
+            color: #78b9d4;
             margin: 34px 0 12px;
         }
 
         .article-body h4 {
-            color: #102c46;
+            color: #e9e7df;
             margin: 24px 0 10px;
         }
 
@@ -59,13 +59,13 @@
             max-width: 780px;
             margin: 28px auto 0;
             padding: 25px 30px;
-            background: #edf4f8;
-            border: 1px solid #d5e0e8;
+            background: #202f3b;
+            border: 1px solid #40515d;
         }
 
         .article-toc h3 {
             margin-top: 0;
-            color: var(--blue);
+            color: #78b9d4;
         }
 
         .article-toc ol {
@@ -80,32 +80,32 @@
 
         .article-toc a,
         .guide-sources a {
-            color: var(--blue);
+            color: #78b9d4;
             overflow-wrap: anywhere;
         }
 
         .article-note {
-            background: #edf4f8;
-            border-left: 4px solid var(--blue);
+            background: #202f3b;
+            border-left: 4px solid #78b9d4;
             padding: 20px 24px;
             margin: 28px 0;
             line-height: 1.8;
-            color: #263746;
+            color: #e9e7df;
         }
 
         .article-warning {
-            border-left-color: var(--accent-red);
+            border-left-color: #c72d45;
         }
 
         .article-example {
-            background: #ffffff;
-            border: 1px solid #d5e0e8;
+            background: #19242e;
+            border: 1px solid #40515d;
             padding: 22px 26px;
             margin: 24px 0;
         }
 
         .article-example h4 {
-            color: var(--blue);
+            color: #78b9d4;
             margin-top: 0;
         }
 
@@ -120,8 +120,41 @@
 
         .article-divider {
             border: 0;
-            border-top: 1px solid #d5e0e8;
+            border-top: 1px solid #40515d;
             margin: 34px 0;
+        }
+
+        .guide-breadcrumb {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 18px 0;
+            color: #aab5bd;
+            font-size: .72rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .guide-breadcrumb a {
+            color: #78b9d4;
+            text-decoration: none;
+        }
+
+        .guide-breadcrumb a:hover {
+            color: #c8a943;
+        }
+
+        .guide-hero {
+            min-height: 330px;
+            padding: 56px 9%;
+        }
+
+        .guide-hero .hero-content {
+            max-width: 900px;
+        }
+
+        .guide-hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            margin-bottom: 16px;
         }
 
         @media (max-width: 600px) {
@@ -129,24 +162,32 @@
             .article-example {
                 padding: 20px;
             }
+
+            .guide-breadcrumb {
+                padding: 16px 7%;
+            }
+
+            .guide-hero {
+                min-height: 280px;
+                padding: 45px 7%;
+            }
         }
-    
-        /* Light theme applies only to the Spotify guide */
+
         .section {
-            background: #ffffff;
-            color: #263746;
+            background: #151d25;
+            color: #e9e7df;
         }
 
         .section h2 {
-            color: #102c46;
+            color: #e9e7df;
         }
 
         .section-description {
-            color: #5d6d7c;
+            color: #aab5bd;
         }
 
         .section-blue {
-            background: #edf4f8;
+            background: #202f3b;
         }
 
     </style>
@@ -184,7 +225,13 @@
 
 <main>
 
-    <section class="hero">
+    <nav class="guide-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html#platforms">MUSIC DIRECTORY</a>
+        <span aria-hidden="true"> / </span>
+        <span aria-current="page">SPOTIFY GUIDE</span>
+    </nav>
+
+    <section class="hero guide-hero">
         <div class="hero-content">
             <span class="eyebrow">PLATFORM GUIDE · 01</span>
             <h1>SPOTIFY<br>LISTENING GUIDE.</h1>
