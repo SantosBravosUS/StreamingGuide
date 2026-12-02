@@ -1,5 +1,3 @@
-console.log("SANTOS BRAVOS Streaming Guide is ready!");
-
 // Spotify player expand / collapse
 document.addEventListener("DOMContentLoaded", () => {
   const player = document.getElementById("spotifyPlayer");
