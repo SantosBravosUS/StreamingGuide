@@ -258,6 +258,43 @@ footer .disclaimer {
     color: #9fb9ca;
 }
 
+.footer-credit {
+    margin-top: 12px;
+}
+
+.footer-socials {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 8px;
+}
+
+.footer-social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #d2e3ee;
+    font-size: 0.875rem;
+    text-decoration: none;
+}
+
+.footer-social-link:hover,
+.footer-social-link:focus-visible {
+    color: var(--accent-yellow);
+}
+
+.footer-social-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+
+.footer-social-link svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
+
 @media (max-width: 850px) {
     .card-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
