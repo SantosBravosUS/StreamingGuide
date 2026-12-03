@@ -272,10 +272,12 @@ footer .disclaimer {
 .footer-social-link {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
     color: #d2e3ee;
-    font-size: 0.875rem;
     text-decoration: none;
+    border-radius: 50%;
 }
 
 .footer-social-link:hover,
@@ -290,9 +292,8 @@ footer .disclaimer {
 
 .footer-social-link svg {
     display: block;
-    flex: 0 0 16px;
-    width: 16px;
-    height: 16px;
+    width: 20px;
+    height: 20px;
     fill: currentColor;
 }
 
