@@ -149,8 +149,7 @@ body {
     text-align: center;
 }
 
-.section h2,
-.about h2 {
+.section h2 {
     font-family: 'Montserrat', sans-serif;
     color: var(--navy);
     font-size: clamp(1.8rem, 4vw, 2.5rem);
@@ -233,18 +232,6 @@ body {
 
 .resource-list a:hover {
     color: var(--blue);
-}
-
-.about {
-    text-align: center;
-    padding: 85px 20px;
-    background: white;
-}
-
-.about p {
-    max-width: 650px;
-    margin: 15px auto 0;
-    color: var(--muted);
 }
 
 footer {
@@ -533,8 +520,7 @@ main section[id] {
     background: #151d25;
 }
 
-.section h2,
-.about h2 {
+.section h2 {
     color: #e9e7df;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -606,8 +592,7 @@ footer .disclaimer {
 }
 
 /* Small editorial accent */
-.section h2::after,
-.about h2::after {
+.section h2::after {
     content: "";
     display: block;
     width: 48px;
@@ -626,49 +611,6 @@ footer .disclaimer {
         letter-spacing: -1px;
     }
 }
-
-/* About section — match the industrial theme */
-.about {
-    background: #151d25;
-    color: #e9e7df;
-    border-top: 1px solid #354653;
-}
-
-.about h2 {
-    color: #e9e7df;
-}
-
-.about .eyebrow {
-    color: #78b9d4;
-}
-
-.about p {
-    color: #aab5bd;
-}
-
-.about-socials {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px 20px;
-    margin-top: 22px;
-}
-
-.about-socials a {
-    color: var(--blue);
-    font-weight: 700;
-    text-decoration: none;
-}
-
-.about-socials a:hover {
-    color: var(--accent-yellow);
-}
-
-.about-socials a:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 4px;
-}
-
 
 /* Hide Spotify player when visitors reach the footer */
 .spotify-floating-player {
