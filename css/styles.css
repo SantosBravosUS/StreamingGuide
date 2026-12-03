@@ -60,19 +60,31 @@ body {
 
 .navigation {
     display: flex;
-    gap: 25px;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px 8px;
     flex-wrap: wrap;
 }
 
 .navigation a {
+    display: block;
     color: white;
     text-decoration: none;
     font-size: 0.78rem;
     font-weight: 700;
+    white-space: nowrap;
+    padding: 8px 10px;
+    border-radius: 4px;
+    transition: color .2s ease, background-color .2s ease;
 }
 
 .navigation a:hover {
     color: #9edcf4;
+}
+
+.navigation a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
 }
 
 .hero {
@@ -309,7 +321,11 @@ footer .disclaimer {
 
     .navigation {
         justify-content: center;
-        gap: 13px 18px;
+        gap: 4px;
+    }
+
+    .navigation a {
+        padding: 8px;
     }
 
     .card-grid {
@@ -451,11 +467,21 @@ body {
 .navigation a {
     color: #d6dce0;
     letter-spacing: 1px;
-    transition: color .2s ease;
 }
 
 .navigation a:hover {
     color: var(--accent-yellow);
+    background: rgba(200, 169, 67, .12);
+}
+
+main section[id] {
+    scroll-margin-top: 7rem;
+}
+
+@media (max-width: 600px) {
+    main section[id] {
+        scroll-margin-top: 12rem;
+    }
 }
 
 .hero {
@@ -616,6 +642,29 @@ footer .disclaimer {
 
 .about p {
     color: #aab5bd;
+}
+
+.about-socials {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 20px;
+    margin-top: 22px;
+}
+
+.about-socials a {
+    color: var(--blue);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.about-socials a:hover {
+    color: var(--accent-yellow);
+}
+
+.about-socials a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
 }
 
 
