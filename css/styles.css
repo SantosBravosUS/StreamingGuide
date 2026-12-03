@@ -395,10 +395,14 @@ footer .disclaimer {
   border: 0;
   background: transparent;
   color: white;
-  font-size: 12px;
-  line-height: 1;
   cursor: pointer;
   padding: 0;
+}
+
+.spotify-toggle svg {
+  display: block;
+  width: 12px;
+  height: 12px;
 }
 
 .spotify-floating-player iframe {
