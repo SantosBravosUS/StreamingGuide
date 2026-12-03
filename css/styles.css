@@ -984,6 +984,28 @@ footer .disclaimer {
     color: #d9bd55;
 }
 
+.platform-alert {
+    width: 100%;
+    padding: 4px;
+    background: repeating-linear-gradient(
+        135deg,
+        #d9bd55 0 8px,
+        #171d23 8px 16px
+    );
+}
+
+.platform-alert span {
+    display: block;
+    padding: 5px 8px;
+    background: #d9bd55;
+    color: #171d23;
+    font-size: .65rem;
+    font-weight: 800;
+    letter-spacing: .7px;
+    line-height: 1.4;
+    text-align: center;
+}
+
 .platform-card a {
     color: #e9e7df;
     text-decoration: none;
