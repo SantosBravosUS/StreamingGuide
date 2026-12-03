@@ -387,12 +387,18 @@ footer .disclaimer {
 }
 
 .spotify-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
   border: 0;
   background: transparent;
   color: white;
-  font-size: 24px;
+  font-size: 12px;
+  line-height: 1;
   cursor: pointer;
-  padding: 0 6px;
+  padding: 0;
 }
 
 .spotify-floating-player iframe {
