@@ -386,10 +386,18 @@ footer .disclaimer {
   letter-spacing: .5px;
 }
 
+.spotify-player-header > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .spotify-toggle {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex: 0 0 24px;
   width: 24px;
   height: 24px;
   border: 0;
