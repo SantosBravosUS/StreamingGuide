@@ -85,3 +85,25 @@ document.addEventListener("DOMContentLoaded", () => {
   type.addEventListener("change", updateDirectory);
   updateDirectory();
 });
+
+// Translation Lab modal
+document.addEventListener("DOMContentLoaded", () => {
+  const trigger = document.getElementById("translationEasterEgg");
+  const dialog = document.getElementById("translationLab");
+  const closeButton = document.getElementById("translationLabClose");
+
+  if (!trigger || !dialog || !closeButton || typeof dialog.showModal !== "function") return;
+
+  trigger.addEventListener("click", () => {
+    dialog.showModal();
+    closeButton.focus();
+  });
+
+  closeButton.addEventListener("click", () => dialog.close());
+
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+
+  dialog.addEventListener("close", () => trigger.focus());
+});

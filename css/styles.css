@@ -1273,3 +1273,135 @@ body {
     top: 0;
     z-index: 1000;
 }
+
+
+.translation-easter-egg {
+    position: absolute;
+    z-index: 3;
+    top: 16%;
+    right: 15%;
+    width: 75px;
+    height: 65px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    cursor: pointer;
+    background: linear-gradient(135deg, #e34462 0 48%, #a91e3b 49% 100%);
+    clip-path: polygon(0 15%, 48% 36%, 100% 0, 72% 62%, 40% 100%, 35% 58%);
+    filter: drop-shadow(5px 7px 3px rgba(0,0,0,.3));
+    transition: transform .2s ease, filter .2s ease;
+}
+
+.translation-easter-egg:hover {
+    transform: scale(1.12);
+}
+
+.translation-easter-egg:focus-visible {
+    outline: 2px solid #e9e7df;
+    outline-offset: 5px;
+}
+
+@media (max-width: 600px) {
+    .translation-easter-egg {
+        top: 8%;
+        right: 10%;
+        width: 48px;
+        height: 42px;
+    }
+}
+
+/* Translation Lab dialog */
+.translation-lab {
+    box-sizing: border-box;
+    overflow: auto;
+    width: min(92vw, 620px);
+    max-height: min(88vh, 760px);
+    padding: clamp(1.5rem, 5vw, 3rem);
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 18px;
+    color: #f4f1e9;
+    background: #17191d;
+    box-shadow: 0 24px 80px rgba(0,0,0,.55);
+}
+
+.translation-lab::backdrop {
+    background: rgba(5,7,10,.78);
+    backdrop-filter: blur(5px);
+}
+
+.translation-lab[open] {
+    animation: translation-lab-in .22s ease-out;
+}
+
+.translation-lab__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.translation-lab__eyebrow {
+    margin: 0 0 .5rem;
+    color: #e34462;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+.translation-lab h2 {
+    margin: 0;
+    color: inherit;
+    font-size: clamp(1.8rem, 6vw, 2.7rem);
+    line-height: 1.05;
+}
+
+.translation-lab__close {
+    display: grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 50%;
+    color: inherit;
+    background: transparent;
+    cursor: pointer;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.translation-lab__close:hover {
+    border-color: #e34462;
+    background: rgba(227,68,98,.14);
+}
+
+.translation-lab__close:focus-visible,
+.translation-lab a:focus-visible {
+    outline: 2px solid #e34462;
+    outline-offset: 4px;
+}
+
+.translation-lab__copy {
+    color: rgba(244,241,233,.82);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.translation-lab__note {
+    margin: 1.25rem 0 0;
+    padding: 1rem 1.1rem;
+    border-left: 3px solid #e34462;
+    border-radius: 0 10px 10px 0;
+    background: rgba(255,255,255,.06);
+}
+
+@keyframes translation-lab-in {
+    from { opacity: 0; transform: translateY(10px) scale(.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .translation-lab[open] { animation: none; }
+}
